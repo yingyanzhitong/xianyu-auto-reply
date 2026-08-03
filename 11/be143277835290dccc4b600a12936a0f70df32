@@ -1,0 +1,28 @@
+CHANGELOG.md
+  s_bfd82453425369::t_e2731a550fe8c6 3-4
+backend-web/app/services/xianyu_publisher.py
+  s_bfd82453425369::t_e2731a550fe8c6 227-232,245-249
+backend-web/pyproject.toml
+  s_bfd82453425369::t_e2731a550fe8c6 3
+backend-web/app/core/config.py
+  s_bfd82453425369::t_e2731a550fe8c6 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "11be143277835290dccc4b600a12936a0f70df32",
+  "prompts": {},
+  "logical_commit_id": "6c606421b8e7a5a3ca830ad5c93dfb73258b44c3",
+  "sessions": {
+    "s_bfd82453425369": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f85cc-e34a-7ae1-8741-43c8bd58c2d6",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "masongzhi <angel001ma@gmail.com>",
+      "total_additions": 29,
+      "total_deletions": 16
+    }
+  }
+}
