@@ -1,0 +1,20 @@
+common/services/promotion_address_selector.py
+  s_9848638a476476::t_c87d9083229550 144,181-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "adbe5a202f1b5eacacd8f74c2b8755db1dccfa3b",
+  "prompts": {},
+  "logical_commit_id": "adbe5a202f1b5eacacd8f74c2b8755db1dccfa3b",
+  "sessions": {
+    "s_9848638a476476": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fef74-fafc-7c31-8a53-8788fb235824",
+        "model": "unknown"
+      },
+      "human_author": "masongzhi <angel001ma@gmail.com>"
+    }
+  }
+}
