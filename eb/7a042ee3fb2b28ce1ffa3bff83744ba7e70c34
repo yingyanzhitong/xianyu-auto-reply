@@ -1,0 +1,36 @@
+backend-web/app/api/routes/admin.py
+  s_8f073b6af74ab1::t_1ad28e6e7334f2 41,777-778,803-804,841-854,887-888
+common/db/init_database.py
+  s_8f073b6af74ab1::t_4ae01721b48181 1174-1175,1862-1865
+common/models/scheduled_task.py
+  s_8f073b6af74ab1::t_c7e399b293bde4 26-27
+common/scheduled_task_time.py
+  s_8f073b6af74ab1::t_1e302734f7ede5 1-34
+common/tests/test_polish_schedule_window.py
+  s_8f073b6af74ab1::t_cb173d4c40eedc 1-26
+frontend/src/api/scheduledTasks.ts
+  s_8f073b6af74ab1::t_bbbe569b48d35f 20-21,39-40,72-77
+frontend/src/pages/admin/ScheduledTasks.tsx
+  s_8f073b6af74ab1::t_9c6ca07b37e037 7,26-28,99-134,169,199,208,263-315
+scheduler/app/services/scheduled_task_service.py
+  s_8f073b6af74ab1::t_9b9a1364717949 19,50-55,117-121,162-163,172-173,191-200,211,215-220
+scheduler/app/services/scheduler_service.py
+  s_8f073b6af74ab1::t_6a18d1523abf79 68-69,601-606,611,628-642
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "eb7a042ee3fb2b28ce1ffa3bff83744ba7e70c34",
+  "prompts": {},
+  "logical_commit_id": "eb7a042ee3fb2b28ce1ffa3bff83744ba7e70c34",
+  "sessions": {
+    "s_8f073b6af74ab1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0425c-a251-7850-b306-1606ce87baa2",
+        "model": "unknown"
+      },
+      "human_author": "masongzhi <angel001ma@gmail.com>"
+    }
+  }
+}
